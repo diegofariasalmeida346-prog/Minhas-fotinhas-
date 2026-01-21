@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pack Exclusivo +18</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+      color: #fff;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      color: #ff4d6d;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      align-items: center;
+      margin-bottom: 60px;
+    }
+    .hero img {
+      width: 100%;
+      border-radius: 16px;
+      filter: blur(8px);
+    }
+    .hero-content h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+    .hero-content ul {
+      list-style: none;
+      padding: 0;
+    }
+    .hero-content ul li {
+      margin-bottom: 10px;
+    }
+    .price {
+      font-size: 2.2rem;
+      color: #00ff99;
+      margin: 20px 0;
+    }
+    .btn {
+      display: inline-block;
+      padding: 16px 30px;
+      background: #ff4d6d;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      background: #ff2f55;
+    }
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-bottom: 60px;
+    }
+    .benefit {
+      background: #1f1f1f;
+      padding: 25px;
+      border-radius: 16px;
+      text-align: center;
+    }
+    .benefit h3 {
+      color: #ff4d6d;
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      opacity: 0.6;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Pack Exclusivo +18 🔥</h1>
+      <p>Conteúdo privado, sensual e exclusivo. Acesso imediato após o pagamento.</p>
+    </header><section class="hero">
+  <img src="preview.jpg" alt="Prévia borrada" />
+  <div class="hero-content">
+    <h2>O que você vai receber</h2>
+    <ul>
+      <li>📸 Fotos exclusivas +18</li>
+      <li>🔗 Acesso imediato via link</li>
